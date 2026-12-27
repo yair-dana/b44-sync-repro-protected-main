@@ -11,6 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "is-odd": "3.0.1",
     "@base44/sdk": "^0.8.72",
     "@base44/vite-plugin": "^1.0.57",
     "@hello-pangea/dnd": "^18.0.1",
